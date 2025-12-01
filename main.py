@@ -32,4 +32,8 @@ if __name__ == "__main__":
 
     for name, wi, he, le, ma, expected in tests:
         result = sort(wi, he, le, ma)
-        print(f"{name}: = {result}")
+        status = "OK" if result == expected else "FAIL"
+        print(
+            f"{name}: sort({wi}, {he}, {le}, {ma}) = {result} "
+            f"(expected: {expected}) -> {status}"
+        )
